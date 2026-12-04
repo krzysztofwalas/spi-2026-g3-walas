@@ -1,0 +1,15 @@
+  7  45 319 zwierzeta.txt
+7 zwierzeta.txt
+45 zwierzeta.txt
+45 zwierzeta.txt
+319 zwierzeta.txt
+cat-help.txt
+litery
+obrazy
+oceny
+wc-1.txt
+wplruep.zip
+zwierzeta.txt
+7
+4
+      1       1       2

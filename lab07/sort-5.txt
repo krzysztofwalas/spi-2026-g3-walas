@@ -1,0 +1,99 @@
+dzik	React od podstaw	2021	Porcello, Eve
+krab	Nauka algorytmów	2022	Heineman, George
+krogulec	Raspberry Pi. Receptury	2020	Monk, Simon
+lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+pyton	Pyton. Leksykon kieszonkowy	2014	Lutz, Mark
+sowa	Wyrażenia regularne	2005	Friedl, Jeffrey
+suhak	Wydajność Javy	2020	Oaks, Scott
+suhak	Wydajność Javy	2020	Oaks, Scott
+sowa	Wyrażenia regularne	2005	Friedl, Jeffrey
+pyton	Pyton. Leksykon kieszonkowy	2014	Lutz, Mark
+lama	Perl. Wprowadzenie	2006	Schwartz, Randal
+krogulec	Raspberry Pi. Receptury	2020	Monk, Simon
+krab	Nauka algorytmów	2022	Heineman, George
+dzik	React od podstaw	2021	Porcello, Eve
+2014
+2005
+2006
+2022
+2020
+2020
+2021
+2005
+2006
+2014
+2020
+2020
+2021
+2022
+2022
+2021
+2020
+2020
+2014
+2006
+2005
+2022
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+root
+daemon
+bin
+sys
+sync
+bin
+daemon
+root
+sync
+sys
+_apt
+avahi
+backup
+bin
+_chrony
+colord
+cups-browsed
+cups-pk-helper
+daemon
+dhcpcd
+dnsmasq
+dom
+fwupd-refresh
+games
+gdm
+geoclue
+gnome-remote-desktop
+hplip
+irc
+list
+lp
+mail
+man
+messagebus
+news
+nm-openvpn
+nobody
+pipewire
+polkitd
+proxy
+root
+rtkit
+saned
+speech-dispatcher
+sssd
+sync
+sys
+syslog
+systemd-network
+systemd-oom
+systemd-resolve
+tcpdump
+tss
+usbmux
+uucp
+uuidd
+whoopsie
+www-data

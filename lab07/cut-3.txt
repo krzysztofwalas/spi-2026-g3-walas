@@ -1,0 +1,37 @@
+Pyton. Leksykon kieszonkowy
+Wyrażenia regularne
+Perl. Wprowadzenie
+Nauka algorytmów
+Wydajność Javy
+Raspberry Pi. Receptury
+React od podstaw
+Pyton. Leksykon kieszonkowy
+Wyrażenia regularne
+Perl. Wprowadzenie
+pyton	2014
+sowa	2005
+lama	2006
+Pyton. Leksykon kieszonkowy	2014	Lutz, Mark
+Wyrażenia regularne	2005	Friedl, Jeffrey
+Perl. Wprowadzenie	2006	Schwartz, Randal
+pyt
+sow
+lam
+kra
+suh
+kro
+dzi
+Lutz, Mark
+Friedl, Jeffrey
+Schwartz, Randal
+Heineman, George
+Oaks, Scott
+Monk, Simon
+Porcello, Eve
+Lutz
+Friedl
+Schwartz
+Heineman
+Oaks
+Monk
+Porcello

@@ -1,0 +1,85 @@
+A
+A
+A
+B
+B
+A
+C
+C
+C
+C
+A
+B
+A
+C
+      3 A
+      2 B
+      1 A
+      4 C
+5	Gerda
+4	Celina
+6	Krystyna
+6	Sara
+4	Hanna
+5	Leszek
+5	Eligiusz
+5	Emilia
+6	Oliwia
+3	Norbert
+1	Anna
+1	Anna
+3	Norbert
+4	Celina
+4	Hanna
+5	Eligiusz
+5	Emilia
+5	Gerda
+5	Leszek
+6	Krystyna
+6	Oliwia
+6	Sara
+1	Anna
+3	Norbert
+4	Celina
+4	Hanna
+5	Eligiusz
+5	Emilia
+5	Gerda
+5	Leszek
+6	Krystyna
+6	Oliwia
+6	Sara
+      1 1	Anna
+      1 3	Norbert
+      1 4	Celina
+      1 4	Hanna
+      1 5	Eligiusz
+      1 5	Emilia
+      1 5	Gerda
+      1 5	Leszek
+      1 6	Krystyna
+      1 6	Oliwia
+      1 6	Sara
+1
+3
+4
+4
+5
+5
+5
+5
+6
+6
+6
+      1 1
+      1 3
+      2 4
+      4 5
+      3 6
+      4 5
+      3 6
+      2 4
+      1 3
+      1 1
+      4 5
+5
