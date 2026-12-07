@@ -1,0 +1,3 @@
+pl_PL.UTF-8
+/usr/sbin/ModemManager
+/usr/sbin/NetworkManager

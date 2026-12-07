@@ -1,0 +1,6 @@
+Metaznaki i literały
+bzip
+dirlist-bin.txt:bzip2
+dirlist-bin.txt:bzip2recover
+dirlist-usr-bin.txt:bzip2
+dirlist-usr-bin.txt:bzip2recover
